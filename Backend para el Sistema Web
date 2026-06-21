@@ -1,0 +1,107 @@
+
+Introducción
+En la actualidad, las aplicaciones web requieren mecanismos que permitan la comunicación entre la interfaz de usuario y las bases de datos de manera eficiente y segura. Para lograr esta interacción se utilizan las API REST, las cuales permiten realizar operaciones sobre los datos mediante solicitudes HTTP. Estas tecnologías son ampliamente utilizadas en el desarrollo de sistemas empresariales debido a su flexibilidad, escalabilidad y facilidad de integración con diferentes plataformas.
+En la presente actividad se desarrolló el backend para el sistema web de la tienda Sara utilizando Java Spring Boot. El objetivo principal consistió en crear una API REST capaz de realizar las operaciones de alta, baja, consulta y modificación de productos almacenados en una base de datos SQL Server. Para ello se implementaron modelos, repositorios, controladores y vistas que permitieron administrar la información de manera dinámica.
+Además, se realizó una investigación sobre los principales métodos HTTP utilizados en las API REST y se aplicaron los conocimientos adquiridos para desarrollar un CRUD funcional. Gracias a esta práctica fue posible fortalecer competencias relacionadas con el desarrollo web, la programación orientada a objetos, el manejo de bases de datos y la arquitectura de aplicaciones empresariales.
+
+Descripción
+La actividad consistió en desarrollar el backend del sistema web de la tienda Sara utilizando el framework Spring Boot. Se creó una aplicación capaz de conectarse a una base de datos SQL Server para gestionar la información relacionada con productos, categorías y marcas.
+Durante el desarrollo se configuraron las dependencias necesarias dentro del proyecto, se estableció la conexión con la base de datos mediante el archivo application.properties y se diseñaron las entidades correspondientes. Posteriormente se implementaron los repositorios y controladores encargados de procesar las solicitudes HTTP y ejecutar las operaciones CRUD.
+Finalmente, se desarrollaron las vistas utilizando Thymeleaf para permitir la interacción de los usuarios con la información almacenada en la base de datos. El resultado fue una aplicación web funcional capaz de administrar productos de forma dinámica y eficiente.
+
+Justificación
+El desarrollo de esta actividad es importante porque permite comprender la manera en que funcionan las aplicaciones web modernas y cómo se comunican con las bases de datos mediante servicios REST. Actualmente, gran parte de los sistemas empresariales utilizan APIs para intercambiar información entre diferentes plataformas, por lo que conocer su funcionamiento representa una habilidad fundamental para cualquier desarrollador.
+Asimismo, la implementación de un CRUD mediante Spring Boot permite poner en práctica conocimientos relacionados con programación orientada a objetos, bases de datos relacionales, arquitectura MVC y consumo de servicios web. Estos conocimientos contribuyen al desarrollo de soluciones tecnológicas más eficientes y escalables.
+Además, la realización de esta práctica ayuda a fortalecer la capacidad de análisis y resolución de problemas al integrar diferentes tecnologías dentro de un mismo proyecto, simulando escenarios reales que pueden presentarse en el ámbito profesional.
+
+
+
+
+
+
+
+
+Investigación
+Principales peticiones HTTP utilizadas en una API REST
+Método	Función	Descripción	Ejemplo de uso
+GET	Consultar información	Permite obtener datos de un recurso existente sin modificarlo.	Consultar la lista de productos registrados en la base de datos.
+POST	Crear información	Permite enviar datos al servidor para crear un nuevo recurso.	Registrar un nuevo producto dentro del sistema.
+PUT	Actualizar información completa	Modifica completamente la información de un recurso existente.	Actualizar todos los datos de un producto.
+PATCH	Actualizar información parcial	Modifica únicamente algunos atributos específicos de un recurso.	Cambiar únicamente el precio de un producto.
+DELETE	Eliminar información	Elimina un recurso almacenado en la base de datos.	Eliminar un producto que ya no se comercializa.
+
+Desarrollo
+Para el desarrollo del backend del sistema web se utilizó Visual Studio Code como entorno de programación y Spring Boot como framework principal. Inicialmente se creó un nuevo proyecto incluyendo las dependencias Spring Web, Spring Data JPA, SQL Server, Validation, Thymeleaf y DevTools.
+Posteriormente se configuró la conexión con la base de datos mediante el archivo application.properties, especificando la dirección del servidor SQL Server, el nombre de la base de datos, usuario y contraseña.
+Una vez establecida la conexión, se crearon las entidades Product, Category y Mark, las cuales representan las tablas de la base de datos. Cada entidad fue complementada con sus respectivos getters y setters para facilitar el acceso a los datos.
+Después se desarrollaron los repositorios utilizando Spring Data JPA, permitiendo realizar operaciones sobre la base de datos sin necesidad de escribir consultas SQL complejas. También se implementó el controlador ProductController, encargado de gestionar las solicitudes HTTP enviadas por los usuarios.
+Finalmente, se diseñaron las vistas utilizando Thymeleaf para mostrar los productos registrados y permitir la realización de operaciones CRUD. Se realizaron cinco inserciones en cada tabla para validar el correcto funcionamiento del sistema y posteriormente se ejecutó la aplicación comprobando que las operaciones de alta, consulta, modificación y eliminación funcionaran correctamente.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Creación del proyecto Spring Boot.
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Configuración del archivo application.properties.
+ 
+
+
+Código de las entidades Product, Category y Mark.
+ 
+
+
+
+
+
+
+
+
+
+Implementación del ProductController.
+ 
+
+
+Creación de los repositorios.
+ 
+
+
+
+
+
+Conclusiones
+Al finalizar esta actividad fue posible comprender la importancia que tienen las API REST dentro del desarrollo de aplicaciones web modernas. La implementación de un backend utilizando Spring Boot permitió conocer la estructura básica de una aplicación empresarial y la forma en que los diferentes componentes trabajan en conjunto para procesar información.
+Durante el desarrollo se fortalecieron conocimientos relacionados con Java, Spring Boot, SQL Server y Spring Data JPA. También se aprendió a establecer conexiones con bases de datos y a realizar operaciones CRUD mediante métodos HTTP, facilitando la administración de información dentro del sistema.
+Otro aspecto importante fue la utilización del patrón MVC, el cual contribuye a mantener una estructura organizada y escalable dentro de la aplicación. Asimismo, el uso de Thymeleaf permitió generar interfaces dinámicas para interactuar con los datos almacenados.
+En conclusión, esta actividad permitió integrar diversos conocimientos adquiridos durante el curso y desarrollar una solución funcional para la gestión de productos de la tienda Sara. La experiencia obtenida resulta valiosa para futuros proyectos relacionados con el desarrollo de sistemas web empresariales.
+
+
+
